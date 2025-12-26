@@ -46,6 +46,18 @@ The goal is to evaluate whether nonlinear models provide meaningful gains over t
 
 ---
 
+## Results
 
+| Model             | RMSE (MW) | R²    | 
+|-------------------|-----------|-------|
+| Linear Regression | 3751.06   | 0.318 |
+| SVR               | 3450      | 0.423 |
 
+The SVR model achieved an 8% reduction in RMSE and a 35% improvement in R² compared to the linear regression baseline.
+
+---
+
+## Sample Forecast
+
+![SVR Forecast](results/svr_forecast_plot.png)
   
